@@ -1,0 +1,1 @@
+-keep class com.moneymate.app.data.remote.** { *; }
