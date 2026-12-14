@@ -10,7 +10,21 @@
 
 **MoneyMate** is a modern, full-stack Android application built with **Kotlin** and **Jetpack Compose** to help students and young adults take complete control of their personal finances. It simplifies tracking daily cashflow, logging income and expenses, managing savings goals, and visualizing spending patterns through interactive analytics.
 
+**Developed by:** Moaz Abdelrahman Abdelwahed Elkersh & Ahmed Ashraf Abdelhaq El-Shennawy  
+**Supervised by:** TA Maryam Rashed
+
 </div>
+
+---
+
+## 👨‍💻 Team Members & Supervision
+
+| Role | Name |
+| :--- | :--- |
+| **Android Developer** | **Moaz Abdelrahman Abdelwahed Elkersh** |
+| **Android Developer** | **Ahmed Ashraf Abdelhaq El-Shennawy** |
+| **Teaching Assistant (Supervisor)** | **TA Maryam Rashed** |
+| **Institution** | Misr Higher Institute for Commerce and Computers — *Mobile Application Development Course* |
 
 ---
 
@@ -25,7 +39,7 @@
 
 | 1. Home Dashboard | 2. Add Income Screen |
 | :---: | :---: |
-| <img src="(1%20-%20Home%20Dashboard).jpg" width="400" alt="Home Dashboard"/> | <img src="(2%20-%20Add%20Income%20Screen).jpg" width="400" alt="Add Income Screen"/> |
+| <img src="(1%20-%20Home%20Dashboard).png" width="400" alt="Home Dashboard"/> | <img src="(2%20-%20Add%20Income%20Screen).png" width="400" alt="Add Income Screen"/> |
 | **Financial Overview & Cashflow:** Displays total balance, monthly **Income vs. Expenses** summary, a 6-month **Money Cashflow** comparative line chart, and wealth-growth insights. | **Streamlined Income Logging:** Dedicated form to record new income entries by specifying the project/source name, client, amount, payment status (*Pending, Paid, Overdue*), date, and payment method. |
 
 | 3. Add Expense Screen | 4. Savings Goals Screen |
