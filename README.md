@@ -23,7 +23,7 @@
 | :--- | :--- |
 | **Android Developer** | **Moaz Abdelrahman Abdelwahed Elkersh** |
 | **Android Developer** | **Ahmed Ashraf Abdelhaq El-Shennawy** |
-| **Teaching Assistant (Supervisor)** | **TA Maryam Rashed** |
+| **Teaching Assistant (Supervisor)** | **TA Maryam Shaker** |
 | **Institution** | Misr Higher Institute for Commerce and Computers — *Mobile Application Development Course* |
 
 ---
