@@ -11,7 +11,7 @@
 **MoneyMate** is a modern, full-stack Android application built with **Kotlin** and **Jetpack Compose** to help students and young adults take complete control of their personal finances. It simplifies tracking daily cashflow, logging income and expenses, managing savings goals, and visualizing spending patterns through interactive analytics.
 
 **Developed by:** Moaz Abdelrahman Abdelwahed Elkersh & Ahmed Ashraf Abdelhaq El-Shennawy  
-**Supervised by:** TA Maryam Rashed
+**Supervised by:** TA Maryam Shaker
 
 </div>
 
